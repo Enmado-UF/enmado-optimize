@@ -1,5 +1,6 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
-  "notes": "เพิ่มปุ่มปรับกราฟิก FiveM สำเร็จรูป 1 คลิก (สายแข่ง FPS สูงสุด / ภาพสวย+ลื่น / กู้กราฟิกเดิม)"
+  "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
+  "notes": "เพิ่มระบบอัปเดตตัวเองอัตโนมัติในคลิกเดียว!"
 }
