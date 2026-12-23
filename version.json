@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มเซิร์ฟโปรด (จำ Pure Mode), ปุ่มเช็กปิงเซิร์ฟ (ICMP/TCP), ก๊อปผลตรวจเครื่องส่งแอดมิน และตัวจูน CitizenFX.ini (PoolSizesIncrease กันเกมแครช!)"
+  "notes": "ยกเครื่องดีไซน์ UI ใหม่ + จัดหมวดหมู่ 7 แท็บชัดเจน, เพิ่มสลับ DNS 1 คลิก, ล้าง Shader การ์ดจอ, มอนิเตอร์สดทุก 3 วิ, เช็ก Hz จอ + โพย NVIDIA และโหมด Auto Game Focus!"
 }
