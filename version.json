@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "ยกเครื่องดีไซน์ UI ใหม่ + จัดหมวดหมู่ 7 แท็บชัดเจน, เพิ่มสลับ DNS 1 คลิก, ล้าง Shader การ์ดจอ, มอนิเตอร์สดทุก 3 วิ, เช็ก Hz จอ + โพย NVIDIA และโหมด Auto Game Focus!"
+  "notes": "แก้ระบบเปิดโปรแกรมอัตโนมัติตอนเปิดคอมให้เด้งขึ้นมาให้เห็นเลย + รองรับโน้ตบุ๊กตอนใช้แบต + อัปเดต Path อัตโนมัติทุกครั้งที่เปิด!"
 }
