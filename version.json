@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "แก้บั๊ก UnauthorizedAccessException บน Windows 11 เครื่องใหม่ และแยกการทำงานอิสระทุกหัวข้อไม่ให้หยุดกลางทาง"
+  "notes": "แก้ปัญหา FiveM เปิดติดสิทธิ์ Administrator — เปิด FiveM ในโหมดผู้ใช้ปกติอัตโนมัติพร้อมตรง Pure Mode!"
 }
