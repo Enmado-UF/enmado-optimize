@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มระบบอัปเดตตัวเองอัตโนมัติในคลิกเดียว!"
+  "notes": "เพิ่มปุ่มล้างไฟล์ขยะ Windows (Temp + CrashDumps) และปุ่มลัดรีสตาร์ทคอมหลังจูนเสร็จ!"
 }
