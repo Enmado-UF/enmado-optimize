@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มระบบเช็ก Pure Mode & เลข Build ของเซิร์ฟอัตโนมัติ พร้อมเข้าเกม/สร้างทางลัดตรงโหมด Pure ไม่ต้องเด้งรีเกม!"
+  "notes": "แก้บั๊ก UnauthorizedAccessException บน Windows 11 เครื่องใหม่ และแยกการทำงานอิสระทุกหัวข้อไม่ให้หยุดกลางทาง"
 }
