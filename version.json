@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "แก้ปัญหา FiveM เปิดติดสิทธิ์ Administrator — เปิด FiveM ในโหมดผู้ใช้ปกติอัตโนมัติพร้อมตรง Pure Mode!"
+  "notes": "เพิ่มเซิร์ฟโปรด (จำ Pure Mode), ปุ่มเช็กปิงเซิร์ฟ (ICMP/TCP), ก๊อปผลตรวจเครื่องส่งแอดมิน และตัวจูน CitizenFX.ini (PoolSizesIncrease กันเกมแครช!)"
 }
