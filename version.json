@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
+  "version": "2.0.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มแท็บใหม่ '🖱️ เมาส์ คีย์บอร์ด & SOCD' (โหมด Snap Tap สลับทิศเดินทันทีเฉพาะใน FiveM + ปรับความไวเมาส์-คีย์บอร์ด 1:1) และล็อก ReShade Add-on เป็นเวอร์ชัน v6.5.1 เสถียร + พรีเซ็ต Enma.ini!"
+  "notes": "เพิ่มพื้นหลังแบนเนอร์ขยับได้ (Motion Design + Parallax) ลายเซ็นสีเงิน Enmado พร้อมธีม Liquid-Chrome Glass โทนขาว-ดำ-เงินเข้าชุดทั้งโปรแกรม (หยุดแอนิเมชันอัตโนมัติตอนย่อลงถาดไม่กินสเปกตอนเล่นเกม)!"
 }
