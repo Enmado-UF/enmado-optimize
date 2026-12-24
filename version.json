@@ -1,6 +1,6 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "ปรับความคมชัดของตัวหนังสือและกระจกพื้นหลังให้อ่านง่ายขึ้น ไม่กลืนกับแสงสีขาว พร้อมเกลาคำอธิบายทุกหน้าให้สั้น กระชับ และอ่านเป็นธรรมชาติมากขึ้น"
+  "notes": "ดันแบนเนอร์พื้นหลัง Enmado ให้เด่นชัดขึ้น พร้อมการ์ดกระจกดำและแถบหัวข้อกระจกฝ้าให้อ่านตัวหนังสือคมชัดทุกจุด + เกลาข้อความให้เป็นกันเองทั้งโปรแกรม"
 }
