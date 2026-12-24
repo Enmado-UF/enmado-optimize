@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มแท็บใหม่ '🎨 ReShade ภาพสวย' ติดตั้ง ReShade (Add-on) พร้อม Shader ครบชุดใน 1 คลิก, ปลดล็อก CitizenFX.ini อัตโนมัติ, แถมพรีเซ็ต Enma.ini + นำเข้าไฟล์ .ini เองได้ และตั้งปุ่มเปิดเมนูได้จากในแอป!"
+  "notes": "เพิ่มแท็บใหม่ '🖱️ เมาส์ คีย์บอร์ด & SOCD' (โหมด Snap Tap สลับทิศเดินทันทีเฉพาะใน FiveM + ปรับความไวเมาส์-คีย์บอร์ด 1:1) และล็อก ReShade Add-on เป็นเวอร์ชัน v6.5.1 เสถียร + พรีเซ็ต Enma.ini!"
 }
