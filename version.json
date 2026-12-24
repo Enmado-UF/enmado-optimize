@@ -1,6 +1,6 @@
 {
-  "version": "2.0.3",
+  "version": "2.0.4",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เปลี่ยนไอคอนแอปใหม่เป็นโลโก้ตัว E สไตล์ Gothic Liquid-Chrome ขาว-ดำ-เงิน เข้าชุดกับแบนเนอร์และธีมกระจกใสทั้งระบบ!"
+  "notes": "ปรับความคมชัดของตัวหนังสือและกระจกพื้นหลังให้อ่านง่ายขึ้น ไม่กลืนกับแสงสีขาว พร้อมเกลาคำอธิบายทุกหน้าให้สั้น กระชับ และอ่านเป็นธรรมชาติมากขึ้น"
 }
