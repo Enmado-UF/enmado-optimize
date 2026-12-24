@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
+  "version": "2.0.3",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "ยกเครื่องระบบ SOCD (Snap Tap) ใหม่หมดให้เสถียรและคมสุดๆ บน FiveM: รองรับทั้งแป้นภาษาไทย-อังกฤษ, ไม่มีคีย์ค้าง, ย้ายการเช็กหน้าต่างออกนอก Hook ลดอาการหน่วงเป็น 0!"
+  "notes": "เปลี่ยนไอคอนแอปใหม่เป็นโลโก้ตัว E สไตล์ Gothic Liquid-Chrome ขาว-ดำ-เงิน เข้าชุดกับแบนเนอร์และธีมกระจกใสทั้งระบบ!"
 }
