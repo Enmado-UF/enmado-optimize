@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มแท็บใหม่ '🛠️ ซ่อม FiveM & สำรองค่า' (แก้บั๊กเสียง/ไมค์ 1 คลิก, สแกนสาเหตุเกมเด้งจาก Log, ล้างเฉพาะ NUI ไม่ลบแคชรถ, สำรอง/กู้คืนค่า FiveM เป็น .zip) + เช็กอัปเดตไวทันที 0 วิ + ระบบตรวจสอบสิทธิ์ออนไลน์!"
+  "notes": "แก้บั๊กกดเปิดเข้าเซิร์ฟ FiveM จากในแอปแล้วค้าง/เด้งปิดเอง (adhesive.dll) — เปลี่ยนมาเปิดผ่าน Windows Shell (explorer.exe) โดยตรง ลื่นและไม่ติดระบบเช็กของ FiveM แล้ว!"
 }
