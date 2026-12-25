@@ -1,6 +1,6 @@
 {
-  "version": "2.0.5",
+  "version": "2.1.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "ดันแบนเนอร์พื้นหลัง Enmado ให้เด่นชัดขึ้น พร้อมการ์ดกระจกดำและแถบหัวข้อกระจกฝ้าให้อ่านตัวหนังสือคมชัดทุกจุด + เกลาข้อความให้เป็นกันเองทั้งโปรแกรม"
+  "notes": "เพิ่มหมวดใหม่ '⏰ ตั้งเวลาปิดเกม (AFK)' ตั้งนับถอยหลังหรือตั้งตามเวลาจริง (เช่น ตี 4 / 6 โมงเช้า) เลือกปิดเฉพาะ FiveM, พักเครื่อง (Sleep) หรือปิดคอมอัตโนมัติ พร้อมแจ้งเตือนก่อน 1 นาทีและโหมดกันเผลอปิดตอนยังเล่นอยู่"
 }
