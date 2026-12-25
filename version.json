@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "อัปเกรดหมวดตั้งเวลาปิดเกม (AFK): เพิ่มตัวเลือกปิดทุกแอปที่เปิดอยู่ก่อนพัก/ปิดเครื่อง (กันค้างหน้าจอไม่ยอมปิด) และเพิ่มระบบตั้งตารางทำซ้ำรายวัน/ช่วงวัน เช่น จ.–ศ. ปิดคอมตี 2 ส่วน ส.–อา. ปิดเฉพาะ FiveM ตี 6!"
+  "notes": "เพิ่มแท็บใหม่ '🛠️ ซ่อม FiveM & สำรองค่า' (แก้บั๊กเสียง/ไมค์ 1 คลิก, สแกนสาเหตุเกมเด้งจาก Log, ล้างเฉพาะ NUI ไม่ลบแคชรถ, สำรอง/กู้คืนค่า FiveM เป็น .zip) + เช็กอัปเดตไวทันที 0 วิ + ระบบตรวจสอบสิทธิ์ออนไลน์!"
 }
