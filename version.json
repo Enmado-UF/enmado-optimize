@@ -1,6 +1,6 @@
 {
-  "version": "2.2.1",
+  "version": "2.3.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "แก้บั๊กกดเปิดเข้าเซิร์ฟ FiveM จากในแอปแล้วค้าง/เด้งปิดเอง (adhesive.dll) — เปลี่ยนมาเปิดผ่าน Windows Shell (explorer.exe) โดยตรง ลื่นและไม่ติดระบบเช็กของ FiveM แล้ว!"
+  "notes": "เพิ่มแท็บใหม่ '🛡️ สแกนไวรัส & กันแฮค' สแกนเจาะลึก 7 ด่าน (Discord Token Stealer, จุดฝังตัว Registry/Startup/Task/WMI/IFEO, โปรเซสแอบต่อเน็ต/รีโมต, ข้อยกเว้น Defender แปลกปลอม, ไฟล์ปลอมนามสกุล, ไฟล์ hosts) + ตรวจไฟล์ต้องสงสัยก่อนเปิด + VirusTotal 70+ ค่าย + ห้องกักกันปลอดภัย โดยไม่แอบเปิดหรือแก้ค่า Antivirus ของเครื่อง!"
 }
