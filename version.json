@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มแท็บใหม่ '🛡️ สแกนไวรัส & กันแฮค' สแกนเจาะลึก 7 ด่าน (Discord Token Stealer, จุดฝังตัว Registry/Startup/Task/WMI/IFEO, โปรเซสแอบต่อเน็ต/รีโมต, ข้อยกเว้น Defender แปลกปลอม, ไฟล์ปลอมนามสกุล, ไฟล์ hosts) + ตรวจไฟล์ต้องสงสัยก่อนเปิด + VirusTotal 70+ ค่าย + ห้องกักกันปลอดภัย โดยไม่แอบเปิดหรือแก้ค่า Antivirus ของเครื่อง!"
+  "notes": "แก้บั๊กแจ้งเตือนผิดพลาดตอนสแกนโฟลเดอร์ Temp (ตัดเครื่องหมาย \\ ท้ายพาธ + อ่านชื่อภัยคุกคามจริงจาก Defender), แก้สีข้อความแจ้งเตือนภัยเป็นสีแดงชัดเจน และเพิ่มปุ่มเปิด Windows Security ในคลิกเดียว!"
 }
