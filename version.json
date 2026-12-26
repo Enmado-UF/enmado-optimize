@@ -1,6 +1,6 @@
 {
-  "version": "2.3.1",
+  "version": "2.4.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "แก้บั๊กแจ้งเตือนผิดพลาดตอนสแกนโฟลเดอร์ Temp (ตัดเครื่องหมาย \\ ท้ายพาธ + อ่านชื่อภัยคุกคามจริงจาก Defender), แก้สีข้อความแจ้งเตือนภัยเป็นสีแดงชัดเจน และเพิ่มปุ่มเปิด Windows Security ในคลิกเดียว!"
+  "notes": "เพิ่มระบบประเมินความแรงคอมอัตโนมัติที่หน้าแรก! บอกตรงๆ ว่าเครื่องแรง กลาง หรือไม่แรง ชี้จุดคอขวด (CPU / การ์ดจอ / RAM) แนะนำสูตรปรับเฉพาะเครื่อง พร้อมปุ่มจูนอัตโนมัติตามสเปกในคลิกเดียว และตารางเทียบสูตรคอมแรง vs คอมไม่แรง!"
 }
