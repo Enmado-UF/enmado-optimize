@@ -1,6 +1,6 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "เพิ่มระบบประเมินความแรงคอมอัตโนมัติที่หน้าแรก! บอกตรงๆ ว่าเครื่องแรง กลาง หรือไม่แรง ชี้จุดคอขวด (CPU / การ์ดจอ / RAM) แนะนำสูตรปรับเฉพาะเครื่อง พร้อมปุ่มจูนอัตโนมัติตามสเปกในคลิกเดียว และตารางเทียบสูตรคอมแรง vs คอมไม่แรง!"
+  "notes": "อัปเกรดชุดลด Input Lag & Latency ต่ำสุดแบบเสถียร (Win11 Timer Resolution, Borderless Flip Model, ปิด ECN & RSC, GPU/USB MSI High, บัฟเฟอร์เมาส์ 32/24 นิ่งทั้ง 1000–8000Hz)! แยกสูตร PC ตั้งโต๊ะ vs โน้ตบุ๊กอัตโนมัติ, แยกโหมดจอ Borderless vs Fullscreen พร้อมคำอธิบายเข้าใจง่าย และปุ่มจูนอัตโนมัติจะไม่ไปแก้ภาพในเกมของลูกค้าแล้ว!"
 }
