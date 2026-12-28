@@ -1,6 +1,6 @@
 {
-  "version": "2.6.0",
+  "version": "2.6.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "อัปเดตใหญ่ชุดปรับคอมครบเครื่อง 6 อย่างใหม่: 1) Auto 0.5ms Timer Resolution ทำงานเฉพาะตอนเปิด FiveM (ปิดเกมคืนค่าทันที) 2) ปลดล็อก Ultimate Performance + ปิด CPU Core Parking 100% บน PC ตั้งโต๊ะ (โน้ตบุ๊กคุมความร้อนแยกโหมด) 3) บังคับ FiveM & GTA V ใช้การ์ดจอแยก 100% 4) ปิดแอปแอบรันเบื้องหลัง Win11 + Chrome/Edge แอบค้าง RAM + ตัด Startup Delay 5) เช็ก/ปรับ Pagefile กัน FiveM เด้ง + สั่ง SSD TRIM กันแมพดินน้ำมัน 6) ปิด Fast Startup ให้ Shut down ล้างเครื่องสะอาดจริงทุกครั้ง!"
+  "notes": "อัปเดต v2.6.1: แก้การปลด CPU Core Parking ให้ครอบคลุม P-Cores บน Intel Gen 12–14 (Windows 11 24H2) + แสดงสถานะ Core Parking และ Pagefile อัตโนมัติได้แม่นยำขึ้น พร้อมชุดปรับคอมครบทั้ง 6 อย่างใหม่จาก v2.6.0 (Auto 0.5ms Timer Resolution, Ultimate Performance, บังคับการ์ดจอแยก 100%, ปิดแอปแอบรัน Win11, SSD TRIM/Pagefile และปิด Fast Startup)!"
 }
