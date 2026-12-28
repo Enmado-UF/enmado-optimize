@@ -1,6 +1,6 @@
 {
-  "version": "2.7.0",
+  "version": "2.7.1",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "อัปเดตใหญ่ความสะดวกสบาย v2.7.0 เพิ่ม 4 ฟีเจอร์ใหม่: 1) ปุ่มลัดกู้ชีวิตในเกมไม่ต้องพับจอ (Ctrl+Alt+R ล้าง RAM, K ปิด FiveM ฉุกเฉิน, S สลับ SOCD, G รีเฟรชการ์ดจอ, A กู้เสียง/ไมค์) 2) เทสความเร็ว DNS จริงทั้ง 5 เจ้า (Cloudflare/Google/Quad9/AdGuard/OpenDNS) พร้อมปุ่มใช้เจ้าไวสุดในคลิกเดียว 3) กู้เสียง & ไมค์ FiveM แบบเต็ม (AudioEndpointBuilder + Audiosrv) + ปุ่มลัด Volume Mixer / Sound 4) สลับโหมด 'เล่นเกม ↔ ทำงาน/พักเครื่อง' ในคลิกเดียวที่แถบซ้าย!"
+  "notes": "อัปเดตปรับปรุงความลื่นไหล v2.7.1: 1) ลดการกิน CPU ตอนพับลง Tray จาก ~11% เหลือแทบเป็น 0% (หยุดเรนเดอร์แอนิเมชันพื้นหลังและหยุดปลุก UI/Timer ตอนซ่อนหน้าต่าง) 2) ปรับค่าเริ่มต้นตัวเร่งเกมจาก Real-Time เป็น High เพื่อลดความเสี่ยงเมาส์หน่วงหรือเสียง Discord สะดุดตอนตีกันหนักๆ 3) เพิ่มการตั้งค่าบังคับคิว P-Core (SCHEDPOLICY/SHORTSCHEDPOLICY) บน Intel Hybrid Gen 12-14 ในโหมด Ultimate Performance!"
 }
