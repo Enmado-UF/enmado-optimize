@@ -1,6 +1,6 @@
 {
-  "version": "2.7.2",
+  "version": "2.7.3",
   "downloadUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/enmado-optimize/releases/latest/download/ENMADO_Optimize.exe",
-  "notes": "อัปเดตแก้บั๊กสำคัญ v2.7.2: 1) แก้บั๊กไม่เซฟเซิร์ฟโปรด ตารางปิดคอมอัตโนมัติ และการตั้งค่า (แก้ Obfuscar ชนกับระบบ JSON ของ .NET 9 + เขียนไฟล์แบบ Atomic กันไฟล์เสีย) 2) ลดการกิน CPU ตอนพับลง Tray จาก ~11% เหลือแทบเป็น 0% 3) ปรับค่าเริ่มต้นตัวเร่งเกมจาก Real-Time เป็น High เพื่อความนิ่งของเมาส์และเสียง 4) เพิ่มบังคับคิว P-Core (SCHEDPOLICY/SHORTSCHEDPOLICY) บน Intel Gen 12-14!"
+  "notes": "อัปเดต ENMADO_Optimize v2.7.3: อัปเกรดระบบความปลอดภัยและการตรวจสอบสิทธิ์การทำงานให้แน่นหนายิ่งขึ้น"
 }
